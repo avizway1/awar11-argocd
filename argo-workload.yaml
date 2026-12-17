@@ -12,7 +12,7 @@ metadata:
     kubernetes.io/change-cause: "updated to 5 replicas"
     team-owner: "avinash@avizacademy.com"
 spec:
-  replicas: 5
+  replicas: 2
   selector:
     matchLabels:
       app: myapp
